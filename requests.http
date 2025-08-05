@@ -1,0 +1,33 @@
+
+### Ping
+GET http://localhost:3000/ping
+
+### Get Products
+GET http://localhost:3000/products
+
+### Get Product
+GET http://localhost:3000/products/laptop
+
+### Add Product 
+POST http://localhost:3000/products
+content-type: application/json
+
+{ 
+  "name": "speakers",
+  "price": 1000,
+  "quantity": 1
+}
+
+### Edit Product 
+PUT  http://localhost:3000/products/speakers
+content-type: application/json
+
+{ 
+  "name": "speakers updated",
+  "price": 1500,
+  "quantity": 50
+}
+
+### Delete Product
+DELETE http://localhost:3000/products/laptop
+
